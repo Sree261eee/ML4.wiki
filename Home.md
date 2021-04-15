@@ -1,4 +1,6 @@
 **In task 1**
+
+
 We are taking data using cifar10.load_data() , then normalized data using .astype("float32") , and did one hot encoding , later created a network ,then added conventional2D layer, which creates conventional kernel which takes layers input and helps to produce a tensor of outputs ->we should compile the model and train it. then after check accuracy as shown below before adding layers and dropout
 
 ![](https://github.com/Sree261eee/ML4/blob/main/screenshot/1a.JPG)
